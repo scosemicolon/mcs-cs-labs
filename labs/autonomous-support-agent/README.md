@@ -361,7 +361,7 @@ For each individual question, do a separate **knowledge search** using the confi
 > 
 > ![alt text](images/test-trigger.png)
 
-32. Check the execution of your  autonomus agent by going to the **Activity** tab. Select the **Refresh** icon until you see the execution.
+32. Check the execution of your  autonomous agent by going to the **Activity** tab. Select the **Refresh** icon until you see the execution.
 
 33. Check the emails in your **Sent** folder in Outlook to see the actual reply the user autonomously sent.
 
@@ -466,7 +466,7 @@ For each individual question, do a separate **knowledge search** using the confi
 
 19. Ensure that you've send a Teams chat at [teams.microsoft.com](https://teams.microsoft.com)
 
-20. Congratualtions! You've gone above and beyond by adding Teams Chat capabilities to your autonomus agent!
+20. Congratulations! You've gone above and beyond by adding Teams Chat capabilities to your autonomous agent!
 
 ---
 
